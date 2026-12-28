@@ -1,6 +1,6 @@
 # Setup
 
 - first install pywal
-- then use wal to set a particular wallpaper that you want the theme of `wal -i <path to wall paper>`
+- then use wal to set a particular wallpaper that you want the theme of `wal -i <path to wall paper>`. Existing color schemes can be used with `wal -f <wal/colorschemes>`
 - the templates will generate the specific files needed for the themes of this rice.
 

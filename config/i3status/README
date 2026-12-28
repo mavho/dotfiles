@@ -1,6 +1,0 @@
-Config for i3status.
-
-i3status is hooked into sway and pywal. Use these configs as a reference. The actual sway configuration is set within wal/templates/i3status.conf - which take the colors from the pywal configuration and sets it in i3status.
-
-You'll need to check the ~/.cache/wal/i3status.conf for the current active configuration
-

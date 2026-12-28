@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/home/moshMav/Pictures/wallpapers/hades2_mel.png",
+    "alpha": "100",
+    "special": {
+        "background": "#0C0410",
+        "foreground": "#bee0f6",
+        "cursor": "#bee0f6"
+    },
+    "colors": {
+        "color0": "#0C0410",
+        "color1": "#9F709F",
+        "color2": "#2298EF",
+        "color3": "#5AA4EB",
+        "color4": "#59CDFE",
+        "color5": "#6DD3FE",
+        "color6": "#92A1E2",
+        "color7": "#bee0f6",
+        "color8": "#859cac",
+        "color9": "#9F709F",
+        "color10": "#2298EF",
+        "color11": "#5AA4EB",
+        "color12": "#59CDFE",
+        "color13": "#6DD3FE",
+        "color14": "#92A1E2",
+        "color15": "#bee0f6"
+    }
+}
