@@ -17,7 +17,7 @@ set $right l
 set $term alacritty
 # Your preferred application launcher
 #set $menu wmenu-run
-set $menu raffi -p
+set $menu raffi -p -c ~/.cache/wal/raffi.yaml 
 
 font pango:Adwaita Mono 11
 
@@ -296,6 +296,10 @@ shadow_color #0000007F
 
 # dim windows that aren't focused
 default_dim_inactive 0.1
+
+
+# raffi menu settings
+for_window [app_id="com.chmouel.raffi"] floating enable, border none, resize set width 45 ppt height 78 ppt, move position center
 
 include @sysconfdir@/sway/config.d/*
 

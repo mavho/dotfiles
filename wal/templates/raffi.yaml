@@ -1,0 +1,14 @@
+version: 1
+general:
+  theme: dark
+  font_size: 20
+  theme_colors:
+    bg_base: "{background}d9"
+    bg_input: "{color0}"
+    accent: "{color4}"
+    accent_hover: "{color5}"
+    text_main: "{foreground}"
+    text_muted: "{color8}"
+    selection_bg: "{color1}"
+    border: "{color2}"
+launchers: {{}}
