@@ -1,4 +1,4 @@
-image={wallpaper}
+image={wallpaper}_blurred
 scaling=fill
 color={background.strip}
 
